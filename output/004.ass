@@ -1,0 +1,62 @@
+[Script Info]
+    ScriptType: v4.00+
+    PlayResX:1920
+    PlayResY:1080
+
+    [V4+ Styles]
+    Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+    Style: Top,Arial,80,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,0,8,80,80,80,1
+    Style: Middle,Arial,80,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,0,5,80,80,80,1
+    Style: Bottom,Arial,80,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,0,2,80,80,80,1
+
+    [Events]
+    Format: Layer,Start,End,Style,MarginL,MarginR,MarginV,Effect,Text
+    Dialogue:0,0:00:00.10,0:00:05.74,Top,0,0,0,,Please call me.
+Dialogue:0,0:00:01.74,0:00:05.74,Middle,0,0,0,,A one-way ticket.
+Dialogue:0,0:00:03.72,0:00:05.74,Bottom,0,0,0,,A round-trip ticket.
+Dialogue:0,0:00:05.79,0:00:12.50,Top,0,0,0,,About 300 kilometers.
+Dialogue:0,0:00:08.50,0:00:12.50,Middle,0,0,0,,Are you going to help\Nher?
+Dialogue:0,0:00:10.71,0:00:12.50,Bottom,0,0,0,,At what time?
+Dialogue:0,0:00:12.55,0:00:20.15,Top,0,0,0,,Can I make an\Nappointment for next\NWednesday?
+Dialogue:0,0:00:15.59,0:00:20.15,Middle,0,0,0,,Can you repeat that,\Nplease?
+Dialogue:0,0:00:18.11,0:00:20.15,Bottom,0,0,0,,Do you have enough\Nmoney?
+Dialogue:0,0:00:20.20,0:00:27.30,Top,0,0,0,,Do you know how to cook?
+Dialogue:0,0:00:22.31,0:00:27.30,Middle,0,0,0,,Do you know what this\Nsays?
+Dialogue:0,0:00:24.60,0:00:27.30,Bottom,0,0,0,,Do you want me to come\Nand pick you up?
+Dialogue:0,0:00:27.35,0:00:33.50,Top,0,0,0,,Does this road go to New\NYork?
+Dialogue:0,0:00:29.84,0:00:33.50,Middle,0,0,0,,Follow me.
+Dialogue:0,0:00:31.61,0:00:33.50,Bottom,0,0,0,,From here to there.
+Dialogue:0,0:00:33.55,0:00:39.55,Top,0,0,0,,Go straight ahead.
+Dialogue:0,0:00:35.51,0:00:39.55,Middle,0,0,0,,Have you arrived?
+Dialogue:0,0:00:37.40,0:00:39.55,Bottom,0,0,0,,Have you been to Boston?
+Dialogue:0,0:00:39.60,0:00:47.00,Top,0,0,0,,How do I get there?
+Dialogue:0,0:00:41.50,0:00:47.00,Middle,0,0,0,,How do I get to Daniel\NStreet?
+Dialogue:0,0:00:44.02,0:00:47.00,Bottom,0,0,0,,How do I get to the\NAmerican Embassy?
+Dialogue:0,0:00:47.05,0:00:54.46,Top,0,0,0,,How long does it take by\Ncar?
+Dialogue:0,0:00:49.59,0:00:54.46,Middle,0,0,0,,How long does it take to\Nget to Georgia?
+Dialogue:0,0:00:52.42,0:00:54.46,Bottom,0,0,0,,How long is the flight?
+Dialogue:0,0:00:54.51,0:01:01.54,Top,0,0,0,,How was the movie?
+Dialogue:0,0:00:56.39,0:01:01.54,Middle,0,0,0,,I have a question I want\Nto ask you.
+Dialogue:0,0:00:59.15,0:01:01.54,Bottom,0,0,0,,I want to ask you a\Nquestion.
+Dialogue:0,0:01:01.59,0:01:08.41,Top,0,0,0,,I wish I had one.
+Dialogue:0,0:01:03.56,0:01:08.41,Middle,0,0,0,,I'd like to make a phone\Ncall.
+Dialogue:0,0:01:05.94,0:01:08.41,Bottom,0,0,0,,I'd like to make a\Nreservation.
+Dialogue:0,0:01:08.46,0:01:15.14,Top,0,0,0,,I'll take that one also.
+Dialogue:0,0:01:10.70,0:01:15.14,Middle,0,0,0,,I'm coming right now.
+Dialogue:0,0:01:12.78,0:01:15.14,Bottom,0,0,0,,I'm going home in four\Ndays.
+Dialogue:0,0:01:15.19,0:01:21.80,Top,0,0,0,,I'm leaving Tomorrow.
+Dialogue:0,0:01:17.35,0:01:21.80,Middle,0,0,0,,I'm looking for the post\Noffice.
+Dialogue:0,0:01:19.85,0:01:21.80,Bottom,0,0,0,,Is this pen yours?
+Dialogue:0,0:01:21.85,0:01:29.10,Top,0,0,0,,One ticket to New York,\Nplease.
+Dialogue:0,0:01:24.71,0:01:29.10,Middle,0,0,0,,One way or round trip?
+Dialogue:0,0:01:26.99,0:01:29.10,Bottom,0,0,0,,Please speak more\Nslowly.
+Dialogue:0,0:01:29.15,0:01:35.84,Top,0,0,0,,Please take me to the\Nairport.
+Dialogue:0,0:01:31.52,0:01:35.84,Middle,0,0,0,,That way.
+Dialogue:0,0:01:33.16,0:01:35.84,Bottom,0,0,0,,The plane departs at\N5:30.
+Dialogue:0,0:01:35.89,0:01:43.20,Top,0,0,0,,They arrived yesterday.
+Dialogue:0,0:01:38.15,0:01:43.20,Middle,0,0,0,,Turn around. Turn left.
+Dialogue:0,0:01:41.58,0:01:43.20,Bottom,0,0,0,,Turn right.
+Dialogue:0,0:01:43.25,0:01:50.72,Top,0,0,0,,What time are you going\Nto the bus station?
+Dialogue:0,0:01:46.18,0:01:50.72,Middle,0,0,0,,When did this happen?
+Dialogue:0,0:01:48.20,0:01:50.72,Bottom,0,0,0,,When did you arrive in\NBoston?
+Dialogue:0,0:01:50.78,0:01:52.76,Top,0,0,0,,When do we arrive?

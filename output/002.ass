@@ -1,0 +1,56 @@
+[Script Info]
+    ScriptType: v4.00+
+    PlayResX:1920
+    PlayResY:1080
+
+    [V4+ Styles]
+    Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+    Style: Top,Arial,80,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,0,8,80,80,80,1
+    Style: Middle,Arial,80,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,0,5,80,80,80,1
+    Style: Bottom,Arial,80,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,0,2,80,80,80,1
+
+    [Events]
+    Format: Layer,Start,End,Style,MarginL,MarginR,MarginV,Effect,Text
+    Dialogue:0,0:00:00.10,0:00:06.45,Top,0,0,0,,I'll take you to the bus\Nstop.
+Dialogue:0,0:00:02.45,0:00:06.45,Middle,0,0,0,,I'm an American.
+Dialogue:0,0:00:04.40,0:00:06.45,Bottom,0,0,0,,I'm cleaning my room.
+Dialogue:0,0:00:06.50,0:00:12.40,Top,0,0,0,,I'm cold.
+Dialogue:0,0:00:08.21,0:00:12.40,Middle,0,0,0,,I'm coming to pick you\Nup.
+Dialogue:0,0:00:10.50,0:00:12.40,Bottom,0,0,0,,I'm going to leave.
+Dialogue:0,0:00:12.45,0:00:19.69,Top,0,0,0,,I'm good, and you?
+Dialogue:0,0:00:14.66,0:00:19.69,Middle,0,0,0,,I'm happy. I'm hungry.
+Dialogue:0,0:00:18.08,0:00:19.69,Bottom,0,0,0,,I'm married.
+Dialogue:0,0:00:19.74,0:00:25.45,Top,0,0,0,,I'm not busy.
+Dialogue:0,0:00:21.61,0:00:25.45,Middle,0,0,0,,I'm not married.
+Dialogue:0,0:00:23.49,0:00:25.45,Bottom,0,0,0,,I'm not ready yet.
+Dialogue:0,0:00:25.50,0:00:31.48,Top,0,0,0,,I'm not sure.
+Dialogue:0,0:00:27.30,0:00:31.48,Middle,0,0,0,,I'm sorry, we're sold\Nout.
+Dialogue:0,0:00:29.78,0:00:31.48,Bottom,0,0,0,,I'm thirsty.
+Dialogue:0,0:00:31.52,0:00:38.89,Top,0,0,0,,I'm very busy, I don't\Nhave time now.
+Dialogue:0,0:00:34.55,0:00:38.89,Middle,0,0,0,,Is Mr. Smith an\NAmerican?
+Dialogue:0,0:00:37.11,0:00:38.89,Bottom,0,0,0,,Is that enough?
+Dialogue:0,0:00:38.94,0:00:46.68,Top,0,0,0,,It's longer than 2\Nmiles.
+Dialogue:0,0:00:41.34,0:00:46.68,Middle,0,0,0,,I've been here for two\Ndays.
+Dialogue:0,0:00:43.66,0:00:46.68,Bottom,0,0,0,,I've heard Texas is a\Nbeautiful place.
+Dialogue:0,0:00:46.72,0:00:52.72,Top,0,0,0,,I've never seen that\Nbefore.
+Dialogue:0,0:00:49.15,0:00:52.72,Middle,0,0,0,,Just a little.
+Dialogue:0,0:00:50.91,0:00:52.72,Bottom,0,0,0,,Just a moment.
+Dialogue:0,0:00:52.78,0:00:58.59,Top,0,0,0,,Let me check.
+Dialogue:0,0:00:54.55,0:00:58.59,Middle,0,0,0,,Let me think about it.
+Dialogue:0,0:00:56.66,0:00:58.59,Bottom,0,0,0,,Let's go have a look.
+Dialogue:0,0:00:58.64,0:01:05.59,Top,0,0,0,,Let's practice English.
+Dialogue:0,0:01:00.85,0:01:05.59,Middle,0,0,0,,May I speak to Mrs.\NSmith, please?
+Dialogue:0,0:01:03.80,0:01:05.59,Bottom,0,0,0,,More than that.
+Dialogue:0,0:01:05.64,0:01:16.14,Top,0,0,0,,Never mind. Next time.
+Dialogue:0,0:01:09.09,0:01:16.14,Middle,0,0,0,,No, thank you. No.
+Dialogue:0,0:01:12.55,0:01:16.14,Bottom,0,0,0,,Nonsense. Not recently.
+Dialogue:0,0:01:16.19,0:01:24.89,Top,0,0,0,,Not yet. Nothing else.
+Dialogue:0,0:01:19.58,0:01:24.89,Middle,0,0,0,,Of course. Okay.
+Dialogue:0,0:01:22.74,0:01:24.89,Bottom,0,0,0,,Please fill out this\Nform.
+Dialogue:0,0:01:24.94,0:01:32.41,Top,0,0,0,,Please take me to this\Naddress.
+Dialogue:0,0:01:27.38,0:01:32.41,Middle,0,0,0,,Please write it down.
+Dialogue:0,0:01:29.30,0:01:32.41,Bottom,0,0,0,,Really? Right here.
+Dialogue:0,0:01:32.46,0:01:37.78,Top,0,0,0,,Right there.
+Dialogue:0,0:01:34.11,0:01:37.78,Middle,0,0,0,,See you later.
+Dialogue:0,0:01:35.88,0:01:37.78,Bottom,0,0,0,,See you tomorrow.
+Dialogue:0,0:01:37.82,0:01:39.75,Top,0,0,0,,See you tonight.

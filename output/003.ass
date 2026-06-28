@@ -1,0 +1,58 @@
+[Script Info]
+    ScriptType: v4.00+
+    PlayResX:1920
+    PlayResY:1080
+
+    [V4+ Styles]
+    Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+    Style: Top,Arial,80,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,0,8,80,80,80,1
+    Style: Middle,Arial,80,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,0,5,80,80,80,1
+    Style: Bottom,Arial,80,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,0,2,80,80,80,1
+
+    [Events]
+    Format: Layer,Start,End,Style,MarginL,MarginR,MarginV,Effect,Text
+    Dialogue:0,0:00:00.10,0:00:07.10,Top,0,0,0,,She's pretty.
+Dialogue:0,0:00:01.84,0:00:07.10,Middle,0,0,0,,Sorry to bother you.
+Dialogue:0,0:00:03.85,0:00:07.10,Bottom,0,0,0,,Stop! Take a chance.
+Dialogue:0,0:00:07.15,0:00:12.55,Top,0,0,0,,Take it outside.
+Dialogue:0,0:00:09.06,0:00:12.55,Middle,0,0,0,,Tell me.
+Dialogue:0,0:00:10.54,0:00:12.55,Bottom,0,0,0,,Thank you, miss.
+Dialogue:0,0:00:12.60,0:00:18.25,Top,0,0,0,,Thank you, sir.
+Dialogue:0,0:00:14.70,0:00:18.25,Middle,0,0,0,,Thank you very much.
+Dialogue:0,0:00:16.80,0:00:18.25,Bottom,0,0,0,,Thank you.
+Dialogue:0,0:00:18.30,0:00:24.15,Top,0,0,0,,Thanks for everything.
+Dialogue:0,0:00:20.27,0:00:24.15,Middle,0,0,0,,Thanks for your help.
+Dialogue:0,0:00:22.30,0:00:24.15,Bottom,0,0,0,,That looks great.
+Dialogue:0,0:00:24.20,0:00:29.55,Top,0,0,0,,That smells bad.
+Dialogue:0,0:00:26.16,0:00:29.55,Middle,0,0,0,,That's alright.
+Dialogue:0,0:00:27.89,0:00:29.55,Bottom,0,0,0,,That's enough.
+Dialogue:0,0:00:29.60,0:00:36.46,Top,0,0,0,,That's fine. That's it.
+Dialogue:0,0:00:32.79,0:00:36.46,Middle,0,0,0,,That's not fair.
+Dialogue:0,0:00:34.69,0:00:36.46,Bottom,0,0,0,,That's not right.
+Dialogue:0,0:00:36.51,0:00:41.74,Top,0,0,0,,That's right.
+Dialogue:0,0:00:38.19,0:00:41.74,Middle,0,0,0,,That's too bad.
+Dialogue:0,0:00:39.99,0:00:41.74,Bottom,0,0,0,,That's too many.
+Dialogue:0,0:00:41.79,0:00:47.99,Top,0,0,0,,That's too much.
+Dialogue:0,0:00:43.59,0:00:47.99,Middle,0,0,0,,The book is under the\Ntable.
+Dialogue:0,0:00:45.91,0:00:47.99,Bottom,0,0,0,,They'll be right back.
+Dialogue:0,0:00:48.04,0:00:53.75,Top,0,0,0,,They're the same.
+Dialogue:0,0:00:49.89,0:00:53.75,Middle,0,0,0,,They're very busy.
+Dialogue:0,0:00:51.80,0:00:53.75,Bottom,0,0,0,,This doesn't work.
+Dialogue:0,0:00:53.80,0:00:59.82,Top,0,0,0,,This is very difficult.
+Dialogue:0,0:00:56.11,0:00:59.82,Middle,0,0,0,,This is very important.
+Dialogue:0,0:00:58.40,0:00:59.82,Bottom,0,0,0,,Try it.
+Dialogue:0,0:00:59.88,0:01:07.10,Top,0,0,0,,Very good, thanks.
+Dialogue:0,0:01:02.28,0:01:07.10,Middle,0,0,0,,We like it very much.
+Dialogue:0,0:01:04.47,0:01:07.10,Bottom,0,0,0,,Would you take a\Nmessage, please?
+Dialogue:0,0:01:07.15,0:01:13.04,Top,0,0,0,,Yes, really.
+Dialogue:0,0:01:09.06,0:01:13.04,Middle,0,0,0,,Your things are all\Nhere.
+Dialogue:0,0:01:11.21,0:01:13.04,Bottom,0,0,0,,You're beautiful.
+Dialogue:0,0:01:13.09,0:01:18.71,Top,0,0,0,,You're very nice.
+Dialogue:0,0:01:15.04,0:01:18.71,Middle,0,0,0,,You're very smart.
+Dialogue:0,0:01:17.05,0:01:18.71,Bottom,0,0,0,,Certainly!
+Dialogue:0,0:01:18.76,0:01:25.85,Top,0,0,0,,Good afternoon.
+Dialogue:0,0:01:20.59,0:01:25.85,Middle,0,0,0,,Good evening, sir.
+Dialogue:0,0:01:22.75,0:01:25.85,Bottom,0,0,0,,Good Luck. Good morning.
+Dialogue:0,0:01:25.90,0:01:34.28,Top,0,0,0,,Great. Happy Birthday.
+Dialogue:0,0:01:29.14,0:01:34.28,Middle,0,0,0,,Have a good trip. Hello.
+Dialogue:0,0:01:32.42,0:01:34.28,Bottom,0,0,0,,Nice to meet you.
